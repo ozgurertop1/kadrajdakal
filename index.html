@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadrajda Kal · Sakin bulmaca</title><meta name="description" content="Kadrajda Kal: yaratığı değil kamerayı yönettiğin sakin bir bulmaca oyunu."><meta name="theme-color" content="#13182c">
+<link rel="icon" href="simge.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head><body>
+<nav><a class="ad" href="index.html">Kadrajda Kal</a><a href="destek.html">Destek</a><a href="gizlilik.html">Gizlilik</a><a href="#en" lang="en">English</a></nav>
+<div class="sahne"><svg id="s" viewBox="0 0 1280 560" role="img" aria-label="Bir uçurumun kenarında bekleyen küçük yaratık; kadrajın içinde bir köprü görünüyor">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa3bf"/><stop offset=".6" stop-color="#d8c9bf"/><stop offset="1" stop-color="#f1d9ae"/></linearGradient>
+<mask id="m"><rect width="1280" height="560" fill="#fff"/><rect id="d" x="470" y="130" width="520" height="292" fill="#000"/></mask></defs>
+<rect width="1280" height="560" fill="url(#g)"/>
+<circle cx="1010" cy="170" r="46" fill="#fff3cf"/>
+<path d="M0 330Q160 230 330 310T660 290T980 300T1280 250V560H0Z" fill="#9db4ba"/>
+<path d="M0 390Q210 300 420 370T860 350T1280 340V560H0Z" fill="#7d9c96"/>
+<path d="M0 408Q240 384 500 400L520 420L508 560H0Z" fill="#4f7468"/>
+<path d="M812 420L830 400Q1050 384 1280 404V560H822Z" fill="#4f7468"/>
+<g id="k" stroke="#6b4a3a" stroke-width="9" stroke-linecap="round" fill="none"><path d="M506 404Q664 446 824 404"/><path stroke-width="4" d="M506 356Q664 398 824 356M506 404V350M824 404V350M585 418V374M664 424V377M744 418V374"/></g>
+<g fill="#2f4b47"><path d="M150 402V300h12v102z"/><circle cx="156" cy="282" r="48"/><circle cx="118" cy="312" r="32"/><circle cx="194" cy="308" r="34"/></g>
+<g><path d="M1084 396V322l44-36 44 36v74z" fill="#5b4a5e"/><path d="M1116 396v-36a12 12 0 0 1 24 0v36z" fill="#f4dd8a"/></g>
+<g><ellipse cx="436" cy="402" rx="30" ry="5" fill="#33524a"/><circle cx="436" cy="372" r="29" fill="#fff6e6"/><ellipse id="g1" cx="440" cy="368" rx="3.6" ry="5" fill="#2a2f45"/><ellipse id="g2" cx="456" cy="368" rx="3.6" ry="5" fill="#2a2f45"/></g>
+<rect width="1280" height="560" fill="#13182c" opacity=".72" mask="url(#m)"/>
+<path id="c" fill="none" stroke="#fff6e6" stroke-width="5" stroke-linecap="round" d="M470 172V130h42M948 130h42v42M990 380v42h-42M512 422h-42v-42"/>
+</svg></div>
+<script>
+(function(){var s=document.getElementById('s'),d=document.getElementById('d'),c=document.getElementById('c'),g1=document.getElementById('g1'),g2=document.getElementById('g2'),x=470,y=130;
+function koy(){d.setAttribute('x',x);d.setAttribute('y',y);c.setAttribute('transform','translate('+(x-470)+' '+(y-130)+')');var k=Math.max(-1,Math.min(1,(x+260-436)/200))*7;g1.setAttribute('cx',433+k);g2.setAttribute('cx',449+k)}
+s.addEventListener('pointermove',function(e){var r=s.getBoundingClientRect();x=Math.max(0,Math.min(760,(e.clientX-r.left)/r.width*1280-260));y=Math.max(0,Math.min(268,(e.clientY-r.top)/r.height*560-146));koy()});koy()})();
+</script>
+<main>
+<h1>Yaratığı değil, kamerayı yönetirsin.</h1>
+<p>Küçük bir yaratık evine doğru kendi kendine yürüyor. Köprüyü gösterirsen fark eder ve geçer. Göstermezsen, onun için o köprü hiç yoktur. Ürkütücü bir gölgeyi gösterirsen korkar ve geri çekilir.</p>
+<p class="soz">Nereye gideceğini değil, ne göreceğini seçersin.</p>
+<p>Üç dünyada 30 kısa sahne, her gün bir Günün Sahnesi ve oynadıkça açılan görünümler. Süre sınırı yok. İnternetsiz oynanır.</p>
+<section lang="en" id="en"><h1>You control the camera, not the creature.</h1>
+<p>A small creature is walking home on its own. Show it a bridge and it notices and crosses. Leave the bridge out, and for the creature it does not exist. Show it a frightening shadow and it backs away.</p>
+<p class="soz">You don't choose where it goes. You choose what it sees.</p>
+<p>30 short scenes across three worlds, a Daily Scene, and looks that unlock as you play. No time limits. Plays offline.</p></section>
+</main>
+<footer><a href="destek.html">Destek / Support</a><a href="gizlilik.html">Gizlilik / Privacy</a><a href="mailto:birharfbirsoru.app@gmail.com">birharfbirsoru.app@gmail.com</a></footer>
+</body></html>
